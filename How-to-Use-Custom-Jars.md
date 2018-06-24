@@ -4,7 +4,7 @@
 * After enabling **Custom HTML/CSS** you can copy the text from the .js file and paste it into the JS tab
 ![Screenshot of JS tab from StreamLabs](https://github.com/Ironfacebuster/twitch-stuff/blob/master/wiki%20images/pasteIntoJSTab.PNG?raw=true)
 
-* After pasting it, you can get **Widget URL** from StreamLabs and paste it into a browser source.
+* After pasting it, you can get **Widget URL** from StreamLabs and paste it into the URL section on a browser source.
 ![How am I supposed to write alternate text for this stuff?](https://github.com/Ironfacebuster/twitch-stuff/blob/master/wiki%20images/createBrowserSource.png?raw=true)
 
 ### Congrats! Enjoy your custom jar!
